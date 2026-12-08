@@ -2,11 +2,11 @@
   "cgv": false,
   "ncc": false,
   "fails": {
-    "cgv": 0,
-    "ncc": 0
+    "cgv": 4,
+    "ncc": 4
   },
   "broken_sent": {
-    "cgv": false,
-    "ncc": false
+    "cgv": true,
+    "ncc": true
   }
 }
