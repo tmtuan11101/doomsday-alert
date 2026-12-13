@@ -2,8 +2,8 @@
   "cgv": false,
   "ncc": false,
   "fails": {
-    "cgv": 60,
-    "ncc": 60
+    "cgv": 67,
+    "ncc": 67
   },
   "broken_sent": {
     "cgv": true,
